@@ -11,7 +11,6 @@ export default function Experience() {
       />
 
       <div className="timeline">
-
         <article className="timeline-item">
           <span className="timeline-dot"></span>
           <div className="content-card">
@@ -28,7 +27,9 @@ export default function Experience() {
         <article className="timeline-item">
           <span className="timeline-dot"></span>
           <div className="content-card">
-            <p className="eyebrow">ACADEMIC LEARNING / PRACTICAL TRAINING | 2 MONTHS</p>
+            <p className="eyebrow">
+              ACADEMIC LEARNING / PRACTICAL TRAINING | 2 MONTHS
+            </p>
             <h3>Django Backend Development</h3>
             <p>
               Learned Django and Python backend development.
@@ -51,8 +52,8 @@ export default function Experience() {
             </p>
           </div>
         </article>
+      </div>
 
-        
       <p className="note">
         This section represents academic learning, training and
         personal project experience. It does not claim professional
