@@ -52,34 +52,7 @@ export default function Experience() {
           </div>
         </article>
 
-        <article className="timeline-item">
-          <span className="timeline-dot"></span>
-          <div className="content-card">
-            <p className="eyebrow">PROJECT EXPERIENCE</p>
-            <h3>Backend and API Development</h3>
-            <p>
-              Built academic and personal projects using Python,
-              Django and Django REST Framework, including task
-              management systems and REST API applications.
-            </p>
-          </div>
-        </article>
-
-        <article className="timeline-item">
-          <span className="timeline-dot"></span>
-          <div className="content-card">
-            <p className="eyebrow">FINAL-YEAR PROJECT</p>
-            <h3>Nepali Legal Assistant</h3>
-            <p>
-              Developed a Nepali-language Retrieval-Augmented
-              Generation (RAG) assistant providing general
-              information about traffic and citizenship services.
-            </p>
-          </div>
-        </article>
-
-      </div>
-
+        
       <p className="note">
         This section represents academic learning, training and
         personal project experience. It does not claim professional
