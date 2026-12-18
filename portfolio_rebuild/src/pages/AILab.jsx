@@ -16,7 +16,7 @@ const experiments = [
     ],
     state: "Academic Project",
     github: "https://github.com/prativa91/Nepal-constitution-rag",
-    demo: ""
+    demo: "https://reportmissingimportsmdschemehttpsapporityappcomseverity4messag.streamlit.app/"
   },
   {
     title: "Nepali Sentiment Analysis",
@@ -31,7 +31,7 @@ const experiments = [
     ],
     state: "In Development",
     github: "",
-    demo: ""
+    demo: "https://nepali-sentiment-analysis-vwkyvybvcwxxc6whj3cbbj.streamlit.app/"
   }
 ];
 
