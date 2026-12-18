@@ -65,12 +65,16 @@ export const projects = [
     github: "https://github.com/prativa91/Nepali-Sentiment-Analysis",
     demo: "https://nepali-sentiment-analysis-vwkyvybvcwxxc6whj3cbbj.streamlit.app/"
   },
-  {
-  id: "nepali-constitution-rag",
+  
+{
+  slug: "nepali-constitution-rag",
   title: "Nepali Constitution Assistant (RAG)",
   category: "Artificial Intelligence",
+  status: "Academic / AI project",
+
   description:
-    "A Retrieval-Augmented Generation (RAG) application that answers questions about the Constitution of Nepal using relevant retrieved constitutional information.",
+    "A Retrieval-Augmented Generation application that answers questions about the Constitution of Nepal using relevant retrieved constitutional information.",
+
   technologies: [
     "Python",
     "RAG",
@@ -79,9 +83,20 @@ export const projects = [
     "FastAPI",
     "LLM"
   ],
+
+  highlights: [
+    "Constitution-based question answering",
+    "Semantic search and document retrieval",
+    "Context-aware answer generation",
+    "Retrieval-Augmented Generation architecture"
+  ],
+
   github: "https://github.com/prativa91/Nepal-constitution-rag",
-  demo: "https://reportmissingimportsmdschemehttpsapporityappcomseverity4messag.streamlit.app/",
+
+  demo: "",
+
   featured: true
-  }
+},
+
 
 ];
