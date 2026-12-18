@@ -93,7 +93,7 @@ export const projects = [
 
   github: "https://github.com/prativa91/Nepal-constitution-rag",
 
-  demo: "",
+  demo: "https://reportmissingimportsmdschemehttpsapporityappcomseverity4messag.streamlit.app/",
 
   featured: true
 },
