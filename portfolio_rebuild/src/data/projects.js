@@ -56,13 +56,32 @@ export const projects = [
   },
   {
     slug: "sentiment-analysis",
-    title: "Multilingual Sentiment Analysis",
+    title: "Nepali Sentiment Analysis",
     category: "AI / NLP",
     status: "In development",
-    description: "An ongoing NLP learning project exploring multilingual sentiment classification and fine-tuning with XLM-RoBERTa.",
+    description: "An  NLP learning project exploring multilingual sentiment classification and fine-tuning with XLM-RoBERTa.",
     technologies: ["Python", "Transformers", "XLM-RoBERTa", "NLP"],
-    highlights: ["Multilingual text classification exploration", "Model fine-tuning practice", "Experimentation and evaluation"],
-    github: "",
-    demo: ""
-  }
+    highlights: ["Nepali text classification exploration", "Model fine-tuning practice", "Experimentation and evaluation"],
+    github: "https://github.com/prativa91/Nepali-Sentiment-Analysis",
+    demo: "https://nepali-sentiment-analysis-vwkyvybvcwxxc6whj3cbbj.streamlit.app/"
+  },
+{
+  id: "nepali-constitution-rag",
+  title: "Nepali Constitution Assistant (RAG)",
+  category: "Artificial Intelligence",
+  description:
+    "A Retrieval-Augmented Generation (RAG) application that answers questions about the Constitution of Nepal using relevant retrieved constitutional information.",
+  technologies: [
+    "Python",
+    "RAG",
+    "FAISS",
+    "Sentence Transformers",
+    "FastAPI",
+    "LLM"
+  ],
+  github: "https://github.com/prativa91/Nepal-constitution-rag",
+  demo: "https://reportmissingimportsmdschemehttpsapporityappcomseverity4messag.streamlit.app/",
+  featured: true
+}
+
 ];
