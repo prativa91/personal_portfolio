@@ -65,7 +65,7 @@ export const projects = [
     github: "https://github.com/prativa91/Nepali-Sentiment-Analysis",
     demo: "https://nepali-sentiment-analysis-vwkyvybvcwxxc6whj3cbbj.streamlit.app/"
   },
-{
+  {
   id: "nepali-constitution-rag",
   title: "Nepali Constitution Assistant (RAG)",
   category: "Artificial Intelligence",
@@ -82,6 +82,6 @@ export const projects = [
   github: "https://github.com/prativa91/Nepal-constitution-rag",
   demo: "https://reportmissingimportsmdschemehttpsapporityappcomseverity4messag.streamlit.app/",
   featured: true
-}
+  }
 
 ];
