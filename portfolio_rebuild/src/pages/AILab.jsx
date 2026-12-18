@@ -29,8 +29,8 @@ const experiments = [
       "Machine Learning",
       "XLM-RoBERTa"
     ],
-    state: "In Development",
-    github: "",
+    
+    github: "https://github.com/prativa91/nepali-sentiment-analysis",
     demo: "https://nepali-sentiment-analysis-vwkyvybvcwxxc6whj3cbbj.streamlit.app/"
   }
 ];
